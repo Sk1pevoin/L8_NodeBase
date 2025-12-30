@@ -1,0 +1,22 @@
+{
+  "name": "L8_NodeBase",
+  "version": "1.0.0",
+  "description": "ЛР: Node.js, OS, FS, dotenv, bcrypt, nodemon, модули",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "cross-env MODE=development node index.js",
+    "build": "cross-env MODE=production node index.js",
+    "deploy": "cross-env MODE=domain node index.js",
+    "bcrypt": "node scripts/bcrypt-hash.js",
+    "use": "node use.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.0.1",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "nodemon": "^2.0.20"
+  }
+}
